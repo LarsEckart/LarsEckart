@@ -2,7 +2,7 @@
 
 ##### Technical Coach @ Rush Street Interactive • Trainer • Speaker
 
-I am an experienced java developer, originally from Germany and living in Estonia since 2013. I enjoy test-driven development, pair programming and improving legacy code.
+I am an experienced java developer, originally from Germany (Karlsruhe/Heidelberg area) and living in Estonia since 2013. I enjoy test-driven development, pair programming and improving legacy code.
 
 ## 🌐 Current work 
 
@@ -10,15 +10,10 @@ I am working for [Rush Street Interactive](https://rushstreetinteractive.com/), 
       
 ## 🌎 Open source contributions
       
-I’am contributing to the java version of [Approvaltests](https://approvaltests.com/). Occassionally I also contribute to [cyber-dojo](https://cyber-dojo.org/), updating the java images to use the latest JDK and versions of JUnit5&Approvaltests.
-      
-## 🗣️ Speaking I’ve done
-      
-Since I've become one of the co-organisers of Tartu Software Developer Guild, I've also done some public speaking outside of my work environment. I spoke about the new features of Java 11 when it released and in February 2020 about Approval testing.
+I’am contributing to the java version of [Approvaltests](https://approvaltests.com/).
 
 
 ### Other stuff
 
-- 🌱 I’m currently learning [elm](https://elm-lang.org/)
-- 👯 I’m looking to collaborate on code katas
+- 🌱 I’m currently learning how to get good results with agentic coding solutions like [Claude Code](https://www.anthropic.com/claude-code) or [Amp](https://sourcegraph.com/amp)
 - 📫 How to reach me: [my website has all my info](https://www.larseckart.com)
