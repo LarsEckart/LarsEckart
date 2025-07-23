@@ -3,6 +3,7 @@
 ##### Technical Coach @ Rush Street Interactive • Trainer • Speaker
 
 I am an experienced java developer, originally from Germany (Karlsruhe/Heidelberg area) and living in Estonia since 2013. I enjoy test-driven development, pair programming and improving legacy code.
+Currently I'm experimenting with agentic AI.
 
 ## 🌐 Current work 
 
