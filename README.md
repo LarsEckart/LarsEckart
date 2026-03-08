@@ -16,5 +16,5 @@ I’am contributing to the java version of [Approvaltests](https://approvaltests
 
 ### Other stuff
 
-- 🌱 I’m currently learning how to get good results with agentic coding solutions like [Claude Code](https://www.anthropic.com/claude-code) or [Amp](https://sourcegraph.com/amp)
+- 🌱 I’m currently learning how to get good results with agentic coding solutions like [Pi](https://pi.dev) or [Amp](https://sourcegraph.com/amp)
 - 📫 How to reach me: [my website has all my info](https://www.larseckart.com)
