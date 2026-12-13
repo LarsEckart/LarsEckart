@@ -4,10 +4,6 @@
 
 I am an experienced java developer, originally from Germany (Karlsruhe/Heidelberg area) and living in Estonia since 2013. I enjoy test-driven development, pair programming and improving legacy code.
 Currently I'm experimenting with agentic AI.
-
-## 🌐 Current work 
-
-I am working for [Rush Street Interactive](https://rushstreetinteractive.com/), helping development teams to do their jobs better.
       
 ## 🌎 Open source contributions
       
