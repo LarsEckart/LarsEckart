@@ -1,6 +1,6 @@
 ### Hi there, I'm [Lars!](https://larseckart.com/) 👋
 
-##### Technical Coach @ Rush Street Interactive • Trainer • Speaker
+##### Technical Coach • Senior Software Engineer • Speaker
 
 I am an experienced java developer, originally from Germany (Karlsruhe/Heidelberg area) and living in Estonia since 2013. I enjoy test-driven development, pair programming and improving legacy code.
 Currently I'm experimenting with agentic AI.
